@@ -27,7 +27,10 @@
 <!-- 2x2 PROJECT SHOWCASE GRID -->
 <!-- HOW TO ADD SCREENSHOTS: Create an `assets/` folder in your `KarouROk` repo, upload 16:9 screenshots (e.g., 800x450px), and replace the placeholder URLs below. -->
 <table width="100%">
-  alt="JumpMaster 2D Platformer" width="100%" />
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/KarouROk/Jumpmaster">
+        <img src="https://placehold.co/800x450/161b22/d2a8ff?text=JumpMaster+%E2%80%94+2D+Pygame+Platformer" alt="JumpMaster 2D Platformer" width="100%" />
       </a>
     </td>
     <td width="50%" align="center">
