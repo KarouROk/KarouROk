@@ -27,22 +27,7 @@
 <!-- 2x2 PROJECT SHOWCASE GRID -->
 <!-- HOW TO ADD SCREENSHOTS: Create an `assets/` folder in your `KarouROk` repo, upload 16:9 screenshots (e.g., 800x450px), and replace the placeholder URLs below. -->
 <table width="100%">
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/KarouROk/shift">
-        <img src="https://placehold.co/800x450/161b22/58a6ff?text=Shift+%E2%80%94+ML+Robustness+Platform" alt="Shift ML Robustness Platform" width="100%" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/KarouROk/ruleframe">
-        <img src="https://placehold.co/800x450/161b22/3fb950?text=Ruleframe+%E2%80%94+Spec+%26+MCP+Workbench" alt="Ruleframe Specification Workbench" width="100%" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/KarouROk/Jumpmaster">
-        <img src="https://placehold.co/800x450/161b22/d2a8ff?text=JumpMaster+%E2%80%94+2D+Pygame+Platformer" alt="JumpMaster 2D Platformer" width="100%" />
+  alt="JumpMaster 2D Platformer" width="100%" />
       </a>
     </td>
     <td width="50%" align="center">
