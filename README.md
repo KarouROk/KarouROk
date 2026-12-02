@@ -1,24 +1,11 @@
-<!--
-  ╔══════════════════════════════════════════════════════════════╗
-  ║  HOW TO CUSTOMIZE                                            ║
-  ╠══════════════════════════════════════════════════════════════╣
-  ║  1. Search & replace YOUR-USERNAME with your GitHub handle.  ║
-  ║  2. Header: edit the greeting, tagline and the two links.    ║
-  ║  3. Projects: swap each <img src> for a screenshot/GIF       ║
-  ║     (put files in an /assets folder, e.g. assets/jump.png).  ║
-  ║     Each <td> is one card; copy/paste a <tr> for a new row.  ║
-  ║  4. Skills: every badge is ONE line. To add a skill, copy a  ║
-  ║     line and change the name, the slug (logo=...) and the    ║
-  ║     hex color (logoColor=...). Slugs: simpleicons.org        ║
-  ╚══════════════════════════════════════════════════════════════╝
--->
+
  
 <!-- ───────────── HEADER ───────────── -->
 <table>
   <tr>
     <td>
       <h3>👋 Hey! Nice to meet you — I'm Karan</h3>
-      <p>CS student at HEPIA (Geneva) · Building ML &amp; tested backend systems · Open to 3–6 month internships (March 2027)</p>
+      <p>CS student at HEPIA (Geneva) - Building ML &amp; tested backend systems - Open to 3–6 month internships (March 2027)</p>
     </td>
     <td align="center" width="140">
       <a href="https://www.linkedin.com/in/YOUR-USERNAME"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
