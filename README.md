@@ -4,7 +4,7 @@
 <table>
   <tr>
     <td>
-      <h3>👋 Hey! Nice to meet you — I'm Karan</h3>
+      <h3>👋 Hey Nice to meet you  I'm Karan</h3>
       <p>CS student at HEPIA (Geneva) - Building ML &amp; tested backend systems - Open to 3–6 month internships (March 2027)</p>
     </td>
     <td align="center" width="140">
