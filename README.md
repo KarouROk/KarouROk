@@ -8,9 +8,9 @@
       <p>CS student at HEPIA (Geneva) - Building ML &amp; tested backend systems - Open to 3–6 month internships (March 2027)</p>
     </td>
     <td align="center" width="140">
-      <a href="https://www.linkedin.com/in/YOUR-USERNAME"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+      <a href="www.linkedin.com/in/karan-yadavv"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" width=100% /></a>
       <br/>
-      <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/-Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+      <a href="yadavkaran457@gmail.com"><img src="https://img.shields.io/badge/-Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" width=100%/></a>
       <!-- Optional extras:
       <br/>
       <a href="https://x.com/YOUR-USERNAME"><img src="https://img.shields.io/badge/-X-000000?style=flat-square&logo=x&logoColor=white" alt="X"/></a>
@@ -41,7 +41,7 @@
 <!-- ───────────── SKILLS ───────────── -->
 <table>
   <tr>
-    <td width="130"><b>languages</b></td>
+    <td width="130"><b>Languages</b></td>
     <td>
       <img src="https://img.shields.io/badge/-Python-161b22?style=flat-square&logo=python&logoColor=3776AB" alt="Python"/>
       <img src="https://img.shields.io/badge/-TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript"/>
@@ -52,7 +52,7 @@
     </td>
   </tr>
   <tr>
-    <td><b>ml &amp; data</b></td>
+    <td><b>ML &amp; Data</b></td>
     <td>
       <img src="https://img.shields.io/badge/-PyTorch-161b22?style=flat-square&logo=pytorch&logoColor=EE4C2C" alt="PyTorch"/>
       <img src="https://img.shields.io/badge/-scikit--learn-161b22?style=flat-square&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn"/>
@@ -63,7 +63,7 @@
     </td>
   </tr>
   <tr>
-    <td><b>agents / ai</b></td>
+    <td><b>Agents / ai</b></td>
     <td>
       <img src="https://img.shields.io/badge/-MCP-161b22?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP"/>
       <img src="https://img.shields.io/badge/-Claude%20Code-161b22?style=flat-square&logo=claude&logoColor=D97757" alt="Claude Code"/>
@@ -71,7 +71,7 @@
     </td>
   </tr>
   <tr>
-    <td><b>tools &amp; infra</b></td>
+    <td><b>Tools &amp; Infra</b></td>
     <td>
       <img src="https://img.shields.io/badge/-Git-161b22?style=flat-square&logo=git&logoColor=F05032" alt="Git"/>
       <img src="https://img.shields.io/badge/-Docker-161b22?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker"/>
