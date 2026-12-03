@@ -23,7 +23,7 @@
   <tr>
     <td width="50%" align="center">
       <a href="https://github.com/YOUR-USERNAME/JumpMaster">
-        <img src="https://placehold.co/600x340/0d1117/c4a7ff?text=JumpMaster&font=montserrat" alt="JumpMaster" width="100%"/>
+        <img src="Screenshot 2026-12-03 at 21.23.45.png" alt="JumpMaster" width="100%"/>
       </a>
       <br/>
       <b>JumpMaster</b> — 2D Pygame platformer
