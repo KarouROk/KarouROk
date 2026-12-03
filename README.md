@@ -33,7 +33,7 @@
         <img src="https://placehold.co/600x340/0d1117/6e7681?text=Next+project+coming+soon&font=montserrat" alt="Next project" width="100%"/>
       </a>
       <br/>
-      <b>Coming soon</b> — ML / agents project
+      <b>Coming soon</b> 
     </td>
   </tr>
   <!-- Add another row of 2 projects by copying the <tr> above -->
