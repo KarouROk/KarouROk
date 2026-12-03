@@ -8,7 +8,7 @@
       <p>CS student at HEPIA (Geneva) - Building ML &amp; tested backend systems - Open to 3–6 month internships (March 2027)</p>
     </td>
     <td align="center" width="140">
-      <a href="www.linkedin.com/in/karan-yadavv"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" width=100% /></a>
+      <a href="https://www.linkedin.com/in/karan-yadavv/"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" width=100% /></a>
       <br/>
       <a href="yadavkaran457@gmail.com"><img src="https://img.shields.io/badge/-Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" width=100%/></a>
       <!-- Optional extras:
@@ -22,14 +22,14 @@
 <table>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/YOUR-USERNAME/JumpMaster">
+      <a href="https://github.com/KarouROk/JumpMaster">
         <img src="Screenshot 2026-12-03 at 21.23.45.png" alt="JumpMaster" width="100%"/>
       </a>
       <br/>
       <b>JumpMaster</b> — 2D Pygame platformer
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/YOUR-USERNAME">
+      <a href="https://github.com/KarouROk">
         <img src="https://placehold.co/600x340/0d1117/6e7681?text=Next+project+coming+soon&font=montserrat" alt="Next project" width="100%"/>
       </a>
       <br/>
