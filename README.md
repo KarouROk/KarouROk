@@ -5,12 +5,18 @@
   <tr>
     <td>
       <h3>👋 Hey Nice to meet you  I'm Karan</h3>
-      <p>CS student at HEPIA (Geneva) - Building ML &amp; tested backend systems - Open to 3–6 month internships (March 2027)</p>
+      <p>CS student at HEPIA (Geneva) - Building ML &amp; tested backend systems - Open to 3–6 month internships (March 2027)
+      <br/> 📧 -> <mark>yadavkaran457@gmail.com</mark> </p>
     </td>
     <td align="center" width="140">
-      <a href="https://www.linkedin.com/in/karan-yadavv/"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" width=100% /></a>
+      <a href="https://www.linkedin.com/in/karan-yadavv/"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" width="100%" /></a>
       <br/>
-      <a href="yadavkaran457@gmail.com"><img src="https://img.shields.io/badge/-Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" width=100%/></a>
+     <a href="https://www.instagram.com/karan03__/"><img src="https://img.shields.io/badge/-Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" width="100%" /></a>
+      <br/>
+     <a href="https://www.youtube.com/@Rockksdude"><img src="https://img.shields.io/badge/-Youtube-8B0000?style=flat-square&logo=youtube&logoColor=white" alt="Youtube" width="100%" /></a>
+      <br/>
+     <a href="https://www.tiktok.com/@randomrockks"><img src="https://img.shields.io/badge/-Tiktok-000000?style=flat-square&logo=tiktok&logoColor=white" alt="Tiktok" width="100%" /></a>
+      <br/>
       <!-- Optional extras:
       <br/>
       <a href="https://x.com/YOUR-USERNAME"><img src="https://img.shields.io/badge/-X-000000?style=flat-square&logo=x&logoColor=white" alt="X"/></a>
