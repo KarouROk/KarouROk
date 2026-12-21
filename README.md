@@ -17,7 +17,7 @@ Open to **3–6 month internships** starting **March 2027**.
 
 | Project | Description |
 | :------ | :---------- |
-| [**Blueprint**](https://github.com/KarouROk/Blueprint) | AI engineering workbench for spec-driven development: a deterministic engine validates and simulates workflow specs, exposed through a visual editor, CLI, REST API and MCP server |
+| [**Blueprint**](https://github.com/KarouROk/Blueprint) | Turns business rules into a checked workflow contract shared by people and AI coding agents: a deterministic engine validates and simulates specs, with a visual editor, CLI, MCP server and a GitHub Action that checks every pull request |
 | [**Echo**](https://github.com/KarouROk/Echo) | Industrial acoustic anomaly detection: flags when a machine starts to sound wrong, where in the recording and in which frequency bands, with a live microphone dashboard |
 | [**HelpdeskAgent**](https://github.com/KarouROk/HelpdeskAgent) | Local AI IT-support agent for the terminal: picks safe, read-only network, system and log checks and explains what it finds |
 | [**OpenDataScore CH**](https://github.com/KarouROk/OpenDataScore) | Weekly health check of all 16k datasets on opendata.swiss: freshness, broken links, licence and completeness, with a 3D publisher view |
@@ -29,7 +29,7 @@ Open to **3–6 month internships** starting **March 2027**.
 
 ### [Blueprint](https://github.com/KarouROk/Blueprint)
 
-Describe a workflow once (actors, states, events, rules) and let deterministic code check it, simulate it and generate test scenarios. Coding agents read the verified spec through MCP instead of guessing, and a LangGraph assistant drafts specs from plain English.
+Describe a workflow once (actors, states, events, rules) and let deterministic code check it, simulate it and generate test scenarios. Coding agents read the verified contract over MCP instead of guessing, a GitHub Action annotates problems on every pull request, and an assistant drafts specs from plain English and shows its changes as a diff. Built with FastAPI, LangGraph and a Next.js + React Flow editor, with a hosted team version in early access.
 
 ### [Echo](https://github.com/KarouROk/Echo)
 
@@ -87,6 +87,7 @@ uv run helpdesk-agent "Is my startup disk nearly full?"
 ![Next.js](https://img.shields.io/badge/-Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/-React-161b22?style=flat-square&logo=react&logoColor=61DAFB)
 ![Three.js](https://img.shields.io/badge/-Three.js-161b22?style=flat-square&logo=threedotjs&logoColor=white)
+![Supabase](https://img.shields.io/badge/-Supabase-161b22?style=flat-square&logo=supabase&logoColor=3FCF8E)
 
 **Tools & Infra**
 ![Git](https://img.shields.io/badge/-Git-161b22?style=flat-square&logo=git&logoColor=F05032)
