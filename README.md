@@ -31,19 +31,13 @@ Open to **3–6 month internships** starting **March 2027**.
 
 Describe a workflow once (actors, states, events, rules) and let deterministic code check it, simulate it and generate test scenarios. Coding agents read the verified spec through MCP instead of guessing, and a LangGraph assistant drafts specs from plain English.
 
-[![Blueprint editor simulating an order and refund workflow](https://raw.githubusercontent.com/KarouROk/Blueprint/main/docs/images/editor-simulation.png)](https://github.com/KarouROk/Blueprint)
-
 ### [Echo](https://github.com/KarouROk/Echo)
 
 End-to-end audio ML pipeline: Isolation Forest and GMM baselines plus a PyTorch convolutional autoencoder, segment-level localisation, and a FastAPI + WebSocket dashboard that learns a machine from your microphone in about 20 seconds.
 
-[![Echo live dashboard](https://raw.githubusercontent.com/KarouROk/Echo/main/docs/images/dashboard.jpg)](https://github.com/KarouROk/Echo)
-
 ### [OpenDataScore CH](https://github.com/KarouROk/OpenDataScore)
 
 How well kept is Switzerland's open data? An async crawler, PostgreSQL and dbt score every dataset on opendata.swiss each week, served by FastAPI to a Next.js + Three.js site.
-
-[![OpenDataScore CH home page](https://raw.githubusercontent.com/KarouROk/OpenDataScore/main/docs/images/home.png)](https://github.com/KarouROk/OpenDataScore)
 
 ### [HelpdeskAgent](https://github.com/KarouROk/HelpdeskAgent)
 
